@@ -5,8 +5,6 @@ on:
     types: [opened, reopened, synchronize, ready_for_review, edited]
   pull_request_review:
     types: [submitted, edited, dismissed]
-  workflow_run:
-    types: [completed]
   workflow_dispatch:
 
 # This workflow only reads GitHub metadata. It never checks out or executes PR code.
